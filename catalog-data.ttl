@@ -1600,6 +1600,11 @@
   ex:name "Solid Community AU" ;
   ex:subType con:OpenSourceProject .
 
+<urn:uuid:4d4d05b9-ad49-4d98-968a-45d130842dcd> a ex:Organization ;
+  ex:landingPage <https://alexandriaconsulting.com> ;
+  ex:name "Alexandria Consulting" ;
+  ex:subType con:Company .
+
 <urn:uuid:4d739ebd-3526-4825-a7f8-be1c5eec5477> a ex:Person ;
   ex:name "David Faveris" .
 
@@ -1912,6 +1917,23 @@
   ex:repository <https://github.com/NeiRo21/solid-client-authn-webext> ;
   ex:status con:Development ;
   ex:subType con:AuthenticatedFetch .
+
+<urn:uuid:6869860c-d40b-4417-a6ce-73f9b5647780> a ex:Person ;
+  ex:landingPage <https://github.com/eric-jahn> ;
+  ex:name "Eric Jahn" .
+
+<urn:uuid:68c8606f-a50d-48e6-91c1-38e38ea56ade> a ex:Software ;
+  ex:description "A self-hostable Solid pod built on the JavaScript Solid Server (JSS), packaged as a Podman pod for easy local, LAN or Kubernetes hosting. It provides identity, sharing/access control, and personal data portability and ownership. Profiles cover local, LAN and invite-only internet deployments behind a Caddy HTTPS proxy, and helper scripts create pods and grant WebIDs access. It ships with sample W3C Unified Care Model (UCM) holonic data for a fictional person, but any RDF can be loaded." ;
+  ex:landingPage <https://github.com/alexandria-consulting/personal-data-locker> ;
+  ex:maintainer <urn:uuid:6869860c-d40b-4417-a6ce-73f9b5647780> ;
+  ex:modified "2026-12-03T15:26:59.000Z"^^xsd:dateTime ;
+  ex:name "Personal Data Locker" ;
+  ex:provider <urn:uuid:4d4d05b9-ad49-4d98-968a-45d130842dcd> ;
+  ex:repository <https://github.com/alexandria-consulting/personal-data-locker> ;
+  ex:socialKeyword "health care, social services, Unified Care Model" ;
+  ex:status con:Development ;
+  ex:subType con:PodServer ;
+  ex:technicalKeyword "pod server, self-hosting, podman, kubernetes, container" .
 
 <urn:uuid:68f6f6b0-2eca-4b24-ba88-bbee0190e3c6> a ex:Person ;
   ex:landingPage <https://github.com/Tpt> ;
